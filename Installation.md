@@ -34,3 +34,11 @@ The last command sets up the local products. Now make sure your environment vari
 
 Also check the ups product dunendlar is setup:
 <pre>ups active | grep dunendlar</pre>
+
+### Following development
+The next time you log into a dunegpvm machine, you only need to do the following:
+<pre>source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
+cd to your local release
+source localProducts_larsoft_v09_53_02_e20_prof/setup
+mrbslp
+</pre>
