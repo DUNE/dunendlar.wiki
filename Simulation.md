@@ -7,6 +7,8 @@ The first command generates 10 neutrino spills in the LArTPC. The second command
 
 The Geant4 simulation output is saved in the format of [sim::SimEnergyDeposit](https://github.com/LArSoft/lardataobj/blob/develop/lardataobj/Simulation/SimEnergyDeposit.h).
 
+Here is an example analyzer module to save the Genie and Geant4 information into a TTree: [SimDump_module.cc](https://github.com/DUNE/dunendlar/blob/main/dunendlar/Analysis/SimDump_module.cc).
+
 Those two commands are all you need to simulate neutrino events in the ND LArTPC. If you are interested in the details in simulation, read on. 
 
 # GENIE simulation
