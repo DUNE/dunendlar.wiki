@@ -1,6 +1,8 @@
 # Run genie and Geant4 simulation
 
-<pre>lar -c prodgenie_nuspill_dunendlartms.fcl
+## Simulate neutrino spills
+
+<pre>lar -c prodgenie_nu_dunendlartms.fcl
 lar -c dunendlartms_g4.fcl genie_nu_spill_gen.root</pre>
 
 The first command generates 10 neutrino spills in the LArTPC. The second command runs Geant4 propagation on the particles from neutrino interactions.
@@ -10,7 +12,12 @@ The Geant4 simulation output is saved in the format of [sim::SimEnergyDeposit](h
 Here is an example analyzer module to save the Genie and Geant4 information into a TTree: [SimDump_module.cc](https://github.com/DUNE/dunendlar/blob/main/dunendlar/Analysis/SimDump_module.cc).
 <pre>lar -c runsimdump.fcl genie_nu_spill_gen_g4.root</pre>
 
-Those two commands are all you need to simulate neutrino events in the ND LArTPC. If you are interested in the details in simulation, read on. 
+## Simulate single neutrino interactions
+
+<pre>lar -c prodgenie_nuspill_dunendlartms.fcl
+lar -c dunendlartms_g4.fcl genie_nu_gen.root</pre>
+
+The above commands are all you need to simulate neutrino events in the ND LArTPC. If you are interested in the details in simulation, read on. 
 
 # GENIE simulation
 
