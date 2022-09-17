@@ -9,7 +9,7 @@ The first command generates 10 neutrino spills in the LArTPC. The second command
 
 The Geant4 simulation output is saved in the format of [sim::SimEnergyDeposit](https://github.com/LArSoft/lardataobj/blob/develop/lardataobj/Simulation/SimEnergyDeposit.h).
 
-Here is an example analyzer module to save the Genie and Geant4 information into a TTree: [SimDump_module.cc](https://github.com/DUNE/dunendlar/blob/main/dunendlar/Analysis/SimDump_module.cc).
+Here is an example analyzer module to save the Genie and Geant4 information into a TTree: [SimDump_module.cc](https://github.com/DUNE/dunendlar/blob/develop/dunendlar/Analysis/SimDump_module.cc).
 <pre>lar -c runsimdump.fcl genie_nu_spill_gen_g4.root</pre>
 
 ## Simulate single neutrino interactions
@@ -23,11 +23,11 @@ The above commands are all you need to simulate neutrino events in the ND LArTPC
 
 LBNF beam simulation is documented in this wiki [page](https://cdcvs.fnal.gov/redmine/projects/lbne-beamsim/wiki) page.
 
-The location and names of the flux files are specified in [genie_dunend.fcl](../blob/main/dunendlar/Generator/genie_dunend.fcl).
+The location and names of the flux files are specified in [genie_dunend.fcl](../blob/develop/dunendlar/Generator/genie_dunend.fcl).
 
 Currently we use the `dk2nu` flux. Those files are located in `/cvmfs/dune.osgstorage.org/pnfs/fnal.gov/usr/dune/persistent/stash/Flux/g4lbne/v3r5p4/QGSP_BERT/OptimizedEngineeredNov2017/`. The ntuple branches are described on this [page](https://cdcvs.fnal.gov/redmine/projects/lbne-beamsim/wiki/Dk2nu_ntuples).
 
-One important configuration file is [LBNFFlux.xml](../blob/main/dunendlar/Generator/LBNFFlux.xml). This file is specified by the environment variable `GDK2NUFLUXXML`, which is automatically setup when you setup dunendlar (through `mrbslp`). There are important configurations in this file:
+One important configuration file is [LBNFFlux.xml](../blob/develop/dunendlar/Generator/LBNFFlux.xml). This file is specified by the environment variable `GDK2NUFLUXXML`, which is automatically setup when you setup dunendlar (through `mrbslp`). There are important configurations in this file:
 ***
 This sets the length unit to be meter in the xml file.
 ```xml
@@ -55,7 +55,7 @@ This specifies a beam window where the neutrinos from the flux file will be plac
     </window>
 ```
 
-A fiducial volume for neutrino interactions is specified in [genie_dunend.fcl](../blob/main/dunendlar/Generator/genie_dunend.fcl). The unit is cm. This defines a box that surrounds the ArgonCube.
+A fiducial volume for neutrino interactions is specified in [genie_dunend.fcl](../blob/develop/dunendlar/Generator/genie_dunend.fcl). The unit is cm. This defines a box that surrounds the ArgonCube.
 ```
 dunendlartms_genie_nu.FiducialCut:             "box:-500,-300,200,500,300,1000"
 ```
@@ -63,11 +63,11 @@ dunendlartms_genie_nu.FiducialCut:             "box:-500,-300,200,500,300,1000"
 # Geometry
 Blue: muon tagger; Red: LArTPC; Magenta: TMS. 
 
-<img src="https://github.com/DUNE/dunendlar/blob/main/dunendlar/Geometry/images/dunend.png"><br>
-<img src="https://github.com/DUNE/dunendlar/blob/main/dunendlar/Geometry/images/xz.png" width = 400>
-<img src="https://github.com/DUNE/dunendlar/blob/main/dunendlar/Geometry/images/yx.png" width = 400>
-<img src="https://github.com/DUNE/dunendlar/blob/main/dunendlar/Geometry/images/yz.png" width = 400>
+<img src="https://github.com/DUNE/dunendlar/blob/develop/dunendlar/Geometry/images/dunend.png"><br>
+<img src="https://github.com/DUNE/dunendlar/blob/develop/dunendlar/Geometry/images/xz.png" width = 400>
+<img src="https://github.com/DUNE/dunendlar/blob/develop/dunendlar/Geometry/images/yx.png" width = 400>
+<img src="https://github.com/DUNE/dunendlar/blob/develop/dunendlar/Geometry/images/yz.png" width = 400>
 
 # Event display
 One simulated neutrino spill:
-<img src="https://github.com/DUNE/dunendlar/blob/main/dunendlar/Generator/images/nuspill.png">
+<img src="https://github.com/DUNE/dunendlar/blob/develop/dunendlar/Generator/images/nuspill.png">
