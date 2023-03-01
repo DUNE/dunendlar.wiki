@@ -50,7 +50,7 @@ mrb i --generator ninja
 mrbslp
 </pre>
 
-The last command sets up the local products. Now make sure your environment variable GDK2NUFLUXXML points to a xml file LBNFFlux.xml.
+The last command sets up the local products. Now make sure your environment variable GDK2NUFLUXXML points to a xml file LBNFFlux.xml. If you want to use the GENIE generator for 2x2, please change line 25 to GNuMIFlux.xml in srcs/dunendlar/ups/product_deps and then redo mrbsetenv and mrbslp. This links the dk2nu package to the MINERvA hall instead of the DUNE ND hall.
 <pre>echo $GDK2NUFLUXXML</pre>
 
 Also check the ups product dunendlar is setup:
